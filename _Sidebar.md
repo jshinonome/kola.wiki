@@ -1,5 +1,0 @@
-- [Home](home)
-- [Getting Started](getting_started)
-- [Connection](connection)
-- [Data Types](data_types)
-- [Utilities](utilities)

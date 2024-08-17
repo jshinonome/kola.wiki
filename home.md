@@ -2,7 +2,7 @@
 
 a [Polars](https://pola-rs.github.io/polars/) Interface to kdb+/q
 
-- Python, [Getting Started](getting_started.md)
+- Python, [Getting Started](getting_started)
 - Rust
 - R, [rpolars with kola](https://github.com/jshinonome/r-polars) based on [rpolars](https://github.com/pola-rs/r-polars)
 

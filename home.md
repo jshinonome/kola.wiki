@@ -2,8 +2,8 @@
 
 a [Polars](https://pola-rs.github.io/polars/) Interface to kdb+/q
 
-- [Python](py-kola/README.md)
-- Rust, `crates/kola` of this repo
+- Python, [Getting Started](getting_started.md)
+- Rust
 - R, [rpolars with kola](https://github.com/jshinonome/r-polars) based on [rpolars](https://github.com/pola-rs/r-polars)
 
 ## Why kola
